@@ -1,7 +1,3 @@
-import sys
-
-print(sys.modules.get("enum"))
-
 import argparse, json, os
 # A1
 

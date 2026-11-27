@@ -55,7 +55,8 @@ def main():
             print(f"{ip}({nr} incercari)  BRUTE FORCE")
     
     
-#python -m arsenal.aparare.detector arsenal/aparare/start/auth.log
+#python -m arsenal.aparare.detector arsenal/aparare/start/auth.log --json    /
+#python -m arsenal.aparare.detector arsenal/aparare/start/auth.log --json > raport.json
 
 if __name__ == "__main__":
     main()
